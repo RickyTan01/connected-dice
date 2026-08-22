@@ -3,15 +3,15 @@
   "version": "2.4.2",
   "manifest_version": 1,
   "author": "RickyTan01",
-  "homepage_url": "PLACEHOLDER_FILLED_IN_STEP_7",
-  "icon": "PLACEHOLDER_FILLED_IN_STEP_7",
+  "homepage_url": "https://rickytan01.github.io/connected-dice/",
+  "icon": "https://rickytan01.github.io/connected-dice/logo.png",
   "description": "Beautiful 3D dice extension with extension integration (self-hosted fork)",
   "action": {
     "title": "Connected Dice",
-    "icon": "PLACEHOLDER_FILLED_IN_STEP_7",
-    "popover": "PLACEHOLDER_FILLED_IN_STEP_7",
+    "icon": "https://rickytan01.github.io/connected-dice/icon.svg",
+    "popover": "https://rickytan01.github.io/connected-dice/index.html",
     "height": 700,
     "width": 375
   },
-  "background_url": "PLACEHOLDER_FILLED_IN_STEP_7"
+  "background_url": "https://rickytan01.github.io/connected-dice/background.html"
 }
