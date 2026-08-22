@@ -6,7 +6,7 @@ OBR.onReady(() => {
   const side = getPopoverAlignment();
   OBR.popover.open({
     id: getPluginId(`popover/${side}`),
-    url: "/popover.html",
+    url: "popover.html",
     width: 0,
     height: 0,
     anchorOrigin: { horizontal: side, vertical: "BOTTOM" },

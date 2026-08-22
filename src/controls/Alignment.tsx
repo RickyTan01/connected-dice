@@ -21,7 +21,7 @@ export function Alignment() {
           await OBR.popover.close(getPluginId(`popover/${side}`));
           await OBR.popover.open({
             id: getPluginId(`popover/${nextSide}`),
-            url: "/popover.html",
+            url: "popover.html",
             width: 0,
             height: 0,
             anchorOrigin: { horizontal: nextSide, vertical: "BOTTOM" },

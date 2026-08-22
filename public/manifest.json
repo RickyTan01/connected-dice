@@ -1,17 +1,17 @@
 {
-  "name": "Connected Dice",
+  "name": "Connected Dice (Self-Hosted)",
   "version": "2.4.2",
   "manifest_version": 1,
-  "author": "Seamus",
-  "homepage_url": "https://extensions.owlbear.rodeo/dice",
-  "icon": "/logo.png",
-  "description": "Beautiful 3D dice extension with extension integration",
+  "author": "RickyTan01",
+  "homepage_url": "PLACEHOLDER_FILLED_IN_STEP_7",
+  "icon": "PLACEHOLDER_FILLED_IN_STEP_7",
+  "description": "Beautiful 3D dice extension with extension integration (self-hosted fork)",
   "action": {
     "title": "Connected Dice",
-    "icon": "/icon.svg",
-    "popover": "/",
+    "icon": "PLACEHOLDER_FILLED_IN_STEP_7",
+    "popover": "PLACEHOLDER_FILLED_IN_STEP_7",
     "height": 700,
     "width": 375
   },
-  "background_url": "/background.html"
+  "background_url": "PLACEHOLDER_FILLED_IN_STEP_7"
 }

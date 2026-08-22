@@ -1,4 +1,6 @@
-# Owlbear Rodeo Dice
+# Owlbear Rodeo Dice (Connected Dice — Self-Hosted Fork)
+
+> **Modified.** This is a fork of [SeamusFinlayson/dice-extension](https://github.com/SeamusFinlayson/dice-extension) ("Connected Dice"), modified on 2026-08-22 by RickyTan01 to build and deploy from a self-hosted GitHub Pages site instead of the original author's paid infrastructure. See the commit history for the specific changes. Licensed under GPL-3.0, same as the original.
 
 Beautiful 3D dice extension for d20 based systems
 
